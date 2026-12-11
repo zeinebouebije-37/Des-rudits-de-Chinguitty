@@ -3,6 +3,6 @@
 > موقع يسلط الضوء على علماء شنقيط الذين لم تنصفهم الشهرة، ويعيد سرد قصصهم ومواقفهم وآثارهم العلمية لتبقى في ذاكرة الأجيال.
 
 ## الصفحات
-- [الرئيسية](https://YOUR-DOMAIN.com/): الشخصيات والقصص
-- [الشخصيات](https://YOUR-DOMAIN.com/#characters): الشاب الشاطر، الكفيه، عنفار، ابن رازكه، ولد اطوير الجنة، لمجيدري، إمام الوطية، ول أنگَڪُ
-- [القصص والمواقف](https://YOUR-DOMAIN.com/#stories)
+- [الرئيسية](https://zeinebouebije-37.github.io/Des-rudits-de-Chinguitty/): الشخصيات والقصص
+- [الشخصيات](https://zeinebouebije-37.github.io/Des-rudits-de-Chinguitty/#characters): الشاب الشاطر، الكفيه، عنفار، ابن رازكه، ولد اطوير الجنة، لمجيدري، إمام الوطية، ول أنگَڪُ
+- [القصص والمواقف](https://zeinebouebije-37.github.io/Des-rudits-de-Chinguitty/#stories)
